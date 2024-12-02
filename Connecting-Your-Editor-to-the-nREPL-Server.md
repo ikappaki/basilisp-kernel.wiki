@@ -29,7 +29,7 @@ nREPL server started on port 54482 on host 127.0.0.1 - nrepl://127.0.0.1:54482
 > [!NOTE]
 > While it’s not necessary to open the project in your editor to connect to the nREPL server, doing so simplifies setup. 
 >
-> If you're not working on a specific project, you can create an empty directory and add a `basilisp.edn` file to get you started.
+> If you're not working on a specific project, you can create an empty `basilisp.edn` file next to the Notebook to get you started.
 
 Open the `basilisp.edn` file in the root of your project to enable Clojure-specific features in your editor.
 
